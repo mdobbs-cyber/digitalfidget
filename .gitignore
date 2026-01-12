@@ -1,0 +1,12 @@
+# MicroPython
+*.mpy
+__pycache__/
+
+# IDEs and Tools
+.vscode/
+.idea/
+.DS_Store
+
+# Board Specific
+.temp/
+*.log
